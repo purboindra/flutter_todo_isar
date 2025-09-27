@@ -9,4 +9,7 @@ class Todo {
   String? title;
   bool done = false;
   DateTime createdAt = DateTime.now();
+
+  @Index()
+  List<String> get titleWords => title == null ? [] : title!.split(' ');
 }
